@@ -2223,13 +2223,6 @@
     ],
     "2026-12-04": [
       {
-        "title": "魔都手账集市",
-        "category": "展览",
-        "done": false,
-        "expanded": false,
-        "detail": "12.4-12.6  9：00-17：00\n国展路1099号南门\n世博展览馆2F3号馆\n法兰克福文具展\n不熟艺术书展"
-      },
-      {
         "title": "瑞金的电梯广告",
         "category": "工作",
         "done": false,
@@ -2379,18 +2372,18 @@
     ],
     "2026-12-05": [
       {
-        "title": "环宇璀璨",
-        "category": "展览",
-        "done": false,
-        "expanded": false,
-        "detail": "大都会艺术博物馆珠宝珍藏展\n26.11.18-27.5.5 9-17点\n上博东馆第一特展厅"
-      },
-      {
         "title": "银杏音乐会",
         "category": "展览",
         "done": false,
         "expanded": false,
         "detail": "11:15 延安东路523号 \n上海城市草坪音乐广场南广场西侧银杏林"
+      },
+      {
+        "title": "魔都手账集市",
+        "category": "展览",
+        "done": false,
+        "expanded": false,
+        "detail": "12.4-12.6  9：00-17：00\n国展路1099号南门\n世博展览馆2F3号馆\n法兰克福文具展\n不熟艺术书展"
       }
     ],
     "2026-11-22": [
@@ -2528,14 +2521,7 @@
       {
         "title": "月会给江颖婷海报",
         "category": "工作",
-        "done": false,
-        "expanded": false,
-        "detail": ""
-      },
-      {
-        "title": "百度推广",
-        "category": "工作",
-        "done": false,
+        "done": true,
         "expanded": false,
         "detail": ""
       },
@@ -2549,7 +2535,7 @@
       {
         "title": "科创1号秋色",
         "category": "工作",
-        "done": false,
+        "done": true,
         "expanded": false,
         "detail": ""
       }
@@ -2586,15 +2572,6 @@
         "done": false,
         "expanded": false,
         "detail": ""
-      }
-    ],
-    "2026-12-01": [
-      {
-        "title": "环贸小红书",
-        "category": "工作",
-        "done": false,
-        "expanded": false,
-        "detail": ""
       },
       {
         "title": "圣诞小视频",
@@ -2604,6 +2581,22 @@
         "detail": "小号发布"
       },
       {
+        "title": "百度推广",
+        "category": "工作",
+        "done": false,
+        "expanded": false,
+        "detail": ""
+      }
+    ],
+    "2026-12-01": [
+      {
+        "title": "月报",
+        "category": "工作",
+        "done": true,
+        "expanded": false,
+        "detail": ""
+      },
+      {
         "title": "局门路秋色",
         "category": "工作",
         "done": false,
@@ -2611,11 +2604,18 @@
         "detail": ""
       },
       {
-        "title": "月报",
+        "title": "环贸小红书",
         "category": "工作",
         "done": false,
         "expanded": false,
         "detail": ""
+      },
+      {
+        "title": "环宇璀璨",
+        "category": "展览",
+        "done": false,
+        "expanded": false,
+        "detail": "大都会艺术博物馆珠宝珍藏展\n26.11.18-27.5.5 9-17点\n上博东馆第一特展厅"
       }
     ],
     "2026-11-29": [
@@ -2764,5 +2764,5 @@
     }
   },
   "memo": "★年假已用3天，加班1D+2H\n  7.27 五一2 \n（6.2 7.16 8.10 春节1） \n★ 每2个月换一次电梯广告\n★ 每周发公寓视频\n★周报\n2026.11.20-2026.11.26\n1、房源发布量3140，办办币获取16580（兑换代码获取0），消耗18465，PV等数据量30162，充值金币0。\n2、用户注册量12、用户活跃度数据319、电话量30。\n3.小红书咨询8组。\n\n★项目中文件夹管理规则：导性文件放在根目录，根据设计需求手册生成的文件放在新建文件夹。项目过程中生成的文件生成的文件不放在根目录，新建文件夹\n\n我喜欢各种各样的味道，便利店里香肠的味道，公园里夏天的味道，舞台上汗水的味道，咖啡馆里是小蛋糕的味道，还有我最喜欢的，家的味道。\n\n\n2024书展：唐老鸭&米奇票根，牛马印章；埃人伊人印章 书单\n2023书展：小王子书签，文字书签，牡丹亭签绘；书单",
-  "version": 1796090898587
+  "version": 1796109465677
 }
